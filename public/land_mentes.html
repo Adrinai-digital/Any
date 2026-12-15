@@ -746,6 +746,19 @@
   padding: 16px 36px;
   font-size: 14px;
 }
+  /* ---------- VIDEO DE PRESENTACION ---------- */
+  .video-wrap{
+    position:relative;
+    aspect-ratio:16/9;
+    max-width:860px;
+    margin:40px auto 0;
+    overflow:hidden;
+    padding:0;
+  }
+  .video-wrap iframe{ position:absolute; inset:0; width:100%; height:100%; border:0; }
+  .video-sec h2{ max-width:none; text-align:center; }
+  .video-sec .kicker{ text-align:center; }
+
   /* ---------- RESPONSIVE ---------- */
   @media (max-width: 1200px){
     .topics-grid, .parts-grid{ grid-template-columns: repeat(3,1fr); gap:16px; }
@@ -823,6 +836,15 @@
       <span>Práctica diaria</span>
     </div>
     <div class="hero-whisper">Una experiencia para volver a mirar.</div>
+  </section>
+
+  <!-- VIDEO DE PRESENTACIÓN -->
+  <section class="section video-sec" id="video">
+    <span class="kicker">Presentación</span>
+    <h2 class="reveal">Conoce el curso.</h2>
+    <div class="video-wrap glass reveal">
+      <iframe src="https://www.youtube.com/embed/BOB1pW0DD2M" title="Presentación del curso Mentes Milagrosas" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
   </section>
 
   <!-- 2. EL PROBLEMA -->
